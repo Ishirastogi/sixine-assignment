@@ -1,12 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz@9..40&display=swap');
 
-@theme {
-  --font-inter: "Inter", sans-serif;
-  --color-lightgreen: #eff5e1;
-  --color-darkgreen: #2d3b36;
-  --color-greyish: #525349;
-  --color-footer-font-color: #e7e8e0;
-  --color-footer-big: #35433e;
-  --color-whitish: #fefff4;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
